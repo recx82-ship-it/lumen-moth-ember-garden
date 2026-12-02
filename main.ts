@@ -1,3 +1,6 @@
+// Lumen Moth — Ember Garden: the hand-in runner for this arcade game. It gathers the
+// playable game/ and screenshots/ from beside this file, copies them into /output, and
+// writes the dossier.json summary via buildDossier for the make.fun judges to read.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
